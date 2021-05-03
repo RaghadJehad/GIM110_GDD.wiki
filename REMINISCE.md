@@ -1,5 +1,5 @@
 # INTRODUCTION
-**_Reminisce_** is a music 2D adventure rhythm-based game, where players can use real [musical instruments](Instruments) and [sing](Vocal System) as their main controls. Players as ‘musicians’ must retrieve their lost memories but little do they know that their music could save the world.
+**_Reminisce_** is a music 2D adventure rhythm-based game, where players can use real [musical instruments](Instruments) and [sing](Vocals System) as their main controls. Players as ‘musicians’ must retrieve their lost memories but little do they know that their music could save the world.
 ## **Overview**
 **_Reminisce_** is not like any other rhythm game, instead of players following a music rhythm they’ll play their own. However, there will be a choice to follow the music of their foes.
 The game is set in a fantasy world once filled with joy now is overpowered by negativity and despair, which caused humans to turn into Mutants beings. It can be played in a single-player or local co-op mode with 3 players.
